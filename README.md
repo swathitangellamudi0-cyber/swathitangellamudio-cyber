@@ -1,39 +1,20 @@
-# Hi 👋, I'm Swathi Tangellamudi
+# Hi, I'm Swathi Tangellamudi 👋
 
-## 🎓 BTech Computer Science Engineering Student
+🎓 B.Tech 3rd Year Student | Computer Science Engineering
 
-## 💻 Aspiring Software Developer
+💻 Interested in Software Development and Artificial Intelligence.
 
-## 👩‍💻 About Me
+### About Me
+- 🌱 Currently learning Python and Java.
+- 💡 Interested in learning new technologies.
+- 🎯 Aspiring Software Developer.
+- 🤝 Interested in Hackathons and Team Projects.
 
-- Currently pursuing BTech in CSE.
-- Learning Python, Java and C programming.
-- Interested in Artificial Intelligence and Machine Learning.
-- Exploring software development through projects and hackathons.
-- Looking for internship opportunities.
-
-## 🛠️ Technical Skills
-
+### Technical Skills
 - Python
 - Java
-- C Programming
+- C
 - HTML
 
-## 🌱 Currently Learning
-
-- Data Structures and Algorithms
-- Web Development
-- Git and GitHub
-
-🎯 My Goals
-
-- Build real-world projects.
-- Improve problem-solving skills.
-- Participate in hackathons.
-- Gain practical experience through internships.
-
-🚀 Projects
-
-- Coming Soon!
-
-⭐ Thank You for Visiting My Profile!
+### Connect With Me
+- GitHub: @swathitangellamudi0
